@@ -1,8 +1,10 @@
 # Flat & Fork
 
-Shared meals, kitchen duties and laundry turns for a rented home. This Vercel version retains the original design and adds resident/cook roles and recurring washing/drying schedules.
+Flat & Fork helps flatmates vote on meals and keep track of kitchen and laundry duties. Residents and cooks have separate roles. When a resident is away, an unfinished duty can move to someone at home for that day.
 
-**Start with [DEPLOY-TO-VERCEL.md](DEPLOY-TO-VERCEL.md).** This folder is the complete Next.js application; no separate backend server is needed. Supabase provides authentication and durable PostgreSQL storage.
+**[Open Flat & Fork](https://flat-and-fork.vercel.app/)** · [Daily handovers](MOBILE-PROFILES-HANDOVER.md) · [Manage multiple flats](MULTIPLE-FLATS.md) · [Deployment guide](DEPLOY-TO-VERCEL.md)
+
+The Next.js application handles the interface and server routes. Supabase handles sign-in and stores each flat’s schedules in PostgreSQL.
 
 ## Included
 
